@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="refresh" content="0; url=https://pipepro-app.github.io/">
+<title>pipePRO mudou de endereço</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#020b26;color:#fff;font:17px/1.5 system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}a{color:#8fdd3c;font-weight:700}</style>
+</head>
+<body>
+<p>O pipePRO mudou de endereço.<br><a href="https://pipepro-app.github.io/">Abrir o pipePRO</a></p>
+<script>
+// tira o app antigo guardado neste celular e vai para o endereço novo
+(async () => {
+  try {
+    if (navigator.serviceWorker) for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister();
+    if (window.caches) for (const k of await caches.keys()) await caches.delete(k);
+  } catch (e) { }
+  location.replace('https://pipepro-app.github.io/');
+})();
+</script>
+</body>
+</html>
